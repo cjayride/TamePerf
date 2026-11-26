@@ -1,0 +1,9 @@
+{
+    "name": "TamePerf",
+    "version_number": "1.0.0",
+    "website_url": "https://discord.gg/cjayride",
+    "description": "Cheaper breeding scans, trough-ranch idle rest, and quieter idle tames. Defers AI rest if IdleBeasts is present.",
+    "dependencies": [
+        "denikson-BepInExPack_Valheim-5.4.2360"
+    ]
+}

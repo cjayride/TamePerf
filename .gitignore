@@ -1,0 +1,8 @@
+bin/
+obj/
+dist/
+Environment.props
+*.user
+.vs/
+Package/*.dll
+Package/*.zip
